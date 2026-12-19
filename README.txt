@@ -7,14 +7,6 @@ What is inside
                01-a.jpg / 01-b.jpg etc. are the two side photos per style,
                yarmi.jpg is the founder photo
 
-Run it on your computer
-1. Unzip this folder.
-2. Easiest: double-click index.html to open it in your browser.
-3. Better (works exactly like a real server):
-   open a terminal in this folder and run
-       python3 -m http.server 8000
-   then visit http://localhost:8000
-
 Notes
 - Fonts (Bodoni Moda, Cormorant, Hanken Grotesk, Babylonica) load from
   Google Fonts, so you need an internet connection for them to show.
